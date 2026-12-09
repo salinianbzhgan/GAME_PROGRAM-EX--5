@@ -1,7 +1,7 @@
 # GAME_PROGRAM-EX--5
 ```
- NAME : ARUNRAJ R
- REG : 212224110006
+ NAME : SALINI A
+ REG : 212223220091
 ```
 # Making Player to collect the ammo and increase the bullet spawn count.
 # Aim
